@@ -1,0 +1,23 @@
+{
+  "name": "Boston Trip | Brock + Vince",
+  "short_name": "Boston Trip",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f3",
+  "theme_color": "#e42127",
+  "description": "Boston trip board",
+  "icons": [
+    {
+      "src": "./app-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
